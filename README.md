@@ -25,4 +25,4 @@ I have built a [record of elections](https://electionsarchive.com) around the wo
 - [`eslint-plugin-inline-utilities`](https://github.com/firatciftci/eslint-plugin-inline-utilities), which keeps utility classes on the element they style
 - Fixes upstream in [Knip](https://github.com/webpro-nl/knip), [OpenSeadragon](https://github.com/openseadragon/openseadragon), [svelte-maplibre](https://github.com/dimfeld/svelte-maplibre), [taze](https://github.com/antfu-collective/taze), and [prettier-plugin-tailwindcss](https://github.com/tailwindlabs/prettier-plugin-tailwindcss)
 
-Most of my work lives in private repositories. See more at [firatciftci.com](https://www.firatciftci.com).
+See more at [firatciftci.com](https://www.firatciftci.com).
