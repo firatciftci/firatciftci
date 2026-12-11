@@ -7,7 +7,7 @@ I have built a [record of elections](https://electionsarchive.com) around the wo
 
 **Down the river**
 
-- [Elections Archive](https://electionsarchive.com), official election results from around the world, from each country’s first election to its latest, down to the precinct, polling station, or ballot box ([code](https://github.com/electarchive/electionsarchive))
+- [Elections Archive](https://electionsarchive.com), official election results from around the world, from each country’s first election to its latest, down to the precinct, polling station, or ballot box ([code](https://github.com/firatciftci/electionsarchive))
 - [Every Dog in New York](https://everydog.nyc), all 96,459 licensed dogs in New York City, by neighborhood ([code](https://github.com/firatciftci/every-dog-in-new-york))
 - [Nişanyan Sözlük](https://www.nisanyansozluk.com), the etymological dictionary of Turkish, with its sister sites for [place names](https://www.nisanyanyeradlari.com), [given names](https://www.nisanyanadlar.com), and [the Armenian geography of Turkey](https://www.nisanyanarmenian.com)
 - [OCHRE](https://ochre.uchicago.edu) websites at the University of Chicago, among them [Ottoman Inscriptions](https://ochre.uchicago.edu/ottoman-inscriptions) and [Cinemetrics](https://cinemetrics.uchicago.edu)
